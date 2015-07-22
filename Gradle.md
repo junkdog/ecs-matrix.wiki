@@ -26,4 +26,4 @@ project(":matrix") {
    ```gradle
 include 'desktop', 'android', 'ios', 'html', 'matrix', 'core'
 ```
-3. `gradlew clean build` or 'gradlew generateMatrix'. Generates `matrix/matrix.html`
+3. `gradlew clean build` or `gradlew generateMatrix`. Generates `matrix/matrix.html`
