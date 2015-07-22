@@ -1,5 +1,7 @@
 # Running ecs-matrix from Gradle
 
+Assumes default libgdx project.
+
 ## Instructions
 
 1. Add to `build.gradle`:
